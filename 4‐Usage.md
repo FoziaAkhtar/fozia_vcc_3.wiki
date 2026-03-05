@@ -30,3 +30,7 @@ git clone https://github.com/your-username/shah-web-developers.git
 This repository is licensed under the terms specified in the LICENSE file
 . Make sure to review it before using or distributing the code.
 
+# MIT License
+
+[MIT License](https://github.com/FoziaAkhtar/fozia_vcc_3_copy?tab=MIT-1-ov-file)
+
