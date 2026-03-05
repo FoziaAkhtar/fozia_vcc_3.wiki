@@ -6,6 +6,8 @@ Shah Web Developers Inc. builds **modern software and websites for businesses**,
 
 ---
 
+![pic](https://img.freepik.com/premium-photo/young-female-web-developer-with-multiple-screens_155807-30759.jpg)
+
 # 📚 Documentation
 
 This wiki contains documentation for our development tools, processes, and project structure.
