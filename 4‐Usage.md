@@ -2,7 +2,6 @@
 
 Welcome to **Shah Web Developers**! This page guides you on how to use the projects in this repository.
 
-[MIT License](https://github.com/FoziaAkhtar/fozia_vcc_3_copy?tab=MIT-1-ov-file)
 [![License](https://img.shields.io/badge/License-MIT-blue.svg)](./LICENSE)
 
 ## 🚀 Installation
